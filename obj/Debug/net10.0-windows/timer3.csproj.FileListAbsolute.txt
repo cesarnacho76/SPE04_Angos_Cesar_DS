@@ -1,0 +1,16 @@
+C:\Users\FIEECEC\source\repos\timer3\timer3\bin\Debug\net10.0-windows\timer3.exe
+C:\Users\FIEECEC\source\repos\timer3\timer3\bin\Debug\net10.0-windows\timer3.deps.json
+C:\Users\FIEECEC\source\repos\timer3\timer3\bin\Debug\net10.0-windows\timer3.runtimeconfig.json
+C:\Users\FIEECEC\source\repos\timer3\timer3\bin\Debug\net10.0-windows\timer3.dll
+C:\Users\FIEECEC\source\repos\timer3\timer3\bin\Debug\net10.0-windows\timer3.pdb
+C:\Users\FIEECEC\source\repos\timer3\timer3\obj\Debug\net10.0-windows\timer3.Form1.resources
+C:\Users\FIEECEC\source\repos\timer3\timer3\obj\Debug\net10.0-windows\timer3.csproj.GenerateResource.cache
+C:\Users\FIEECEC\source\repos\timer3\timer3\obj\Debug\net10.0-windows\timer3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\FIEECEC\source\repos\timer3\timer3\obj\Debug\net10.0-windows\timer3.AssemblyInfoInputs.cache
+C:\Users\FIEECEC\source\repos\timer3\timer3\obj\Debug\net10.0-windows\timer3.AssemblyInfo.cs
+C:\Users\FIEECEC\source\repos\timer3\timer3\obj\Debug\net10.0-windows\timer3.csproj.CoreCompileInputs.cache
+C:\Users\FIEECEC\source\repos\timer3\timer3\obj\Debug\net10.0-windows\timer3.dll
+C:\Users\FIEECEC\source\repos\timer3\timer3\obj\Debug\net10.0-windows\refint\timer3.dll
+C:\Users\FIEECEC\source\repos\timer3\timer3\obj\Debug\net10.0-windows\timer3.pdb
+C:\Users\FIEECEC\source\repos\timer3\timer3\obj\Debug\net10.0-windows\timer3.genruntimeconfig.cache
+C:\Users\FIEECEC\source\repos\timer3\timer3\obj\Debug\net10.0-windows\ref\timer3.dll
